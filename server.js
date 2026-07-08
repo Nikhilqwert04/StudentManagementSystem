@@ -1,6 +1,7 @@
-require("dotenv").config({ path: './src/.env' })
-const app = require("./src/app")
-const connectdb = require("./src/db/db.js")
+import dotenv from 'dotenv';
+dotenv.config({ path: './src/.env' });
+import app from "./src/app.js";
+import connectdb from "./src/db/db.js";
 
 connectdb()
     .then(() => {

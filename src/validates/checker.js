@@ -1,4 +1,4 @@
-const { body } = require('express-validator')
+import { body } from "express-validator";
 
 const userRegisterValidator = () => {
     return [
@@ -50,4 +50,4 @@ const userLoginValidator = () => {
 }
 
 
-module.exports = {userRegisterValidator, userLoginValidator}
+export {userRegisterValidator, userLoginValidator};

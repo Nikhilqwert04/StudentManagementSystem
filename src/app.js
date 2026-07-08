@@ -1,5 +1,5 @@
-const express = require("express")
-const cookieParse = require("cookie-parser")
+import express from "express";
+import cookieParse from "cookie-parser";
 const app = express()
 
 
@@ -7,10 +7,10 @@ const app = express()
 app.use(cookieParse())
 app.use(express.json())
 
-const authRouter = require("./routes/auth.routes.js")
-const roleRouter = require("./routes/role.router.js")
+import authRouter from "./routes/auth.routes.js";
+import roleRouter from "./routes/role.router.js";
 
 app.use("/api/v1/auth", authRouter)
 app.use("/api/v1/role", roleRouter)
 
-module.exports = app
+export default app;

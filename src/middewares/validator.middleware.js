@@ -1,5 +1,5 @@
-const {validationResult} = require('express-validator')
-const ApiError = require('../utils/api-error')
+import {validationResult} from "express-validator";
+import ApiError from "../utils/api-error.js";
 
 const validate = (req,res,next)=>{
     const error = validationResult(req)
@@ -15,4 +15,4 @@ const validate = (req,res,next)=>{
     next(new ApiError(422,"Recieved data is not valid",allError))
 }
 
-module.exports=validate
+export default validate;
