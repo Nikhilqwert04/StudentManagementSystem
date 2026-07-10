@@ -1,9 +1,13 @@
 import express from "express";
 import cookieParse from "cookie-parser";
-const app = express()
+import cors from "cors";
 
+const app = express();
 
-
+app.use(cors({
+    origin: 'http://localhost:5173',
+    credentials: true
+}));
 app.use(cookieParse())
 app.use(express.json())
 

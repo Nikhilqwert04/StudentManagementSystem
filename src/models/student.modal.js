@@ -16,10 +16,7 @@ let UserSchema = new mongoose.Schema({
     },
     role:{
         type:String,
-
-        default:{
-            role:"student"
-        }
+        default: "student"
     },
     username: {
         type: String,
